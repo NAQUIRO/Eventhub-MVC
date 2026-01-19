@@ -1,11 +1,5 @@
 <?php
-/**
- * Script para generar hash de contraseña
- * Ejecutar desde línea de comandos: php app/utils/generar_hash_password.php
- * 
- * Uso: php generar_hash_password.php [password]
- * Si no se proporciona password, se usará 'admin123' por defecto
- */
+
 
 $password = $argv[1] ?? 'admin123';
 
