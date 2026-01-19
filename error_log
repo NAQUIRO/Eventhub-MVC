@@ -1,0 +1,1 @@
+[26-Nov-2025 08:02:24 America/Lima] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/ixocakuy/aplicacionesdistribuidas.cetivirgendelapuerta.com/grupo07/Aplicaciones-2U/app/presentation/auth/procesar_registro.php on line 2
